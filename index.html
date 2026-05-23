@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Garden Villa Sapanca | Lüks Havuzlu Villa</title>
+    <meta name="description" content="Sapanca’da özel havuzlu, doğa manzaralı premium villa deneyimi. Hidden Garden Villa ile huzurlu, korunaklı ve lüks tatil sizi bekliyor. Hemen rezervasyon yapın.">
+    <meta name="keywords" content="sapanca villa, sapanca havuzlu villa, sapanca kiralık villa, luxury sapanca villa, sapanca bungalov, sapanca tatil evi, korunaklı villa sapanca, lüks sapanca villaları">
+    <meta name="author" content="Hidden Garden Villa Sapanca">
+    <link rel="canonical" href="https://hiddengardensapanca.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hiddengardensapanca.com/">
+    <meta property="og:title" content="Hidden Garden Villa Sapanca | Lüks Havuzlu Villa">
+    <meta property="og:description" content="Sapanca’da özel havuzlu, doğa manzaralı premium villa deneyimi. Hidden Garden Villa ile huzurlu ve lüks tatil sizi bekliyor.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hiddengardensapanca.com/">
+    <meta property="twitter:title" content="Hidden Garden Villa Sapanca | Lüks Havuzlu Villa">
+    <meta property="twitter:description" content="Sapanca’da özel havuzlu, doğa manzaralı premium villa deneyimi. Hidden Garden Villa ile huzurlu ve lüks tatil sizi bekliyor.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome & Tailwind CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                luxuryGreen: {
+                  50: '#f0fdf4',
+                  100: '#dcfce7',
+                  800: '#064e3b',
+                  900: '#022c22',
+                  950: '#01140f', // Rich deep emerald forest black
+                },
+                luxuryGold: {
+                  100: '#fdf6e2',
+                  500: '#d4af37', // Traditional Gold
+                  600: '#c5a880', // Premium muted champagne gold
+                  700: '#a38253',
+                },
+                luxuryBeige: {
+                  50: '#fcfbf7',
+                  100: '#faf7f2',
+                  200: '#f3ede2',
+                  300: '#e7dcce',
+                }
+              },
+              fontFamily: {
+                serif: ['Playfair Display', 'serif'],
+                sans: ['Plus Jakarta Sans', 'sans-serif'],
+              }
+            }
+          }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #faf7f2;
+            color: #022c22;
+        }
+        .luxury-title {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom dynamic scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf7f2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c5a880;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #064e3b;
+        }
+        /* Glassmorphism custom classes */
+        .glass-navbar {
+            background: rgba(1, 20, 15, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(197, 168, 128, 0.15);
+        }
+        .glass-card {
+            background: rgba(250, 247, 242, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(197, 168, 128, 0.2);
+        }
+        .glass-card-dark {
+            background: rgba(2, 44, 34, 0.45);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(197, 168, 128, 0.15);
+        }
+        /* Scroll reveal class setup */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Interactive Glowing Border Hover Effect */
+        .gold-glow:hover {
+            box-shadow: 0 0 25px rgba(197, 168, 128, 0.4);
+            border-color: #d4af37;
+        }
+    </style>
+
+    <!-- Google Structured Data (Schema Markup) for Lodging Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LodgingBusiness",
+      "name": "Hidden Garden Villa Sapanca",
+      "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sapanca'da doğanın kalbinde, özel havuzlu ve şömineli premium tatil villası.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sapanca",
+        "addressRegion": "Sakarya",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "40.6934",
+        "longitude": "30.2676"
+      },
+      "telephone": "+905551234567",
+      "priceRange": "$$$$",
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Özel Isıtmalı Havuz",
+          "value": "true"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Şömine",
+          "value": "true"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Tam Korunaklı Bahçe",
+          "value": "true"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- WhatsApp Floating Action Trigger -->
+    <a href="https://wa.me/905551234567?text=Merhaba,%20Hidden%20Garden%20Villa%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+       target="_blank" 
+       rel="noopener"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl flex items-center justify-center hover:scale-115 transition-transform duration-300 hover:shadow-[0_0_20px_#25D366] group"
+       aria-label="WhatsApp üzerinden rezervasyon yapın">
+        <i class="fab fa-whatsapp text-3xl"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-out whitespace-nowrap font-medium text-sm ml-0 group-hover:ml-2">WhatsApp Destek</span>
+    </a>
+
+    <!-- Top Notice bar -->
+    <div class="bg-luxuryGreen-950 text-luxuryBeige-100 text-xs py-2 px-4 text-center border-b border-luxuryGold-700/20 tracking-widest uppercase">
+        <span class="inline-block animate-pulse mr-2 text-luxuryGold-500">✦</span> 2026 Sezonu Isıtmalı Havuz & Jakuzi Rezervasyonlarımız Başlamıştır
+    </div>
+
+    <header class="sticky top-0 z-40 transition-all duration-300 glass-navbar" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
+            <!-- Brand Logo elements -->
+            <a href="#hero" class="flex flex-col select-none">
+                <span class="luxury-title text-xl sm:text-2xl font-semibold tracking-widest text-luxuryGold-500">HIDDEN GARDEN</span>
+                <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-luxuryBeige-200">Sapanca Luxury Villa</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex space-x-8 lg:space-x-10 text-xs uppercase tracking-widest font-medium text-luxuryBeige-100">
+                <a href="#özellikler" class="hover:text-luxuryGold-500 transition-colors py-2">Özellikler</a>
+                <a href="#galeri" class="hover:text-luxuryGold-500 transition-colors py-2">Galeri</a>
+                <a href="#neden-biz" class="hover:text-luxuryGold-500 transition-colors py-2">Neden Biz?</a>
+                <a href="#konum" class="hover:text-luxuryGold-500 transition-colors py-2">Konum</a>
+                <a href="#faq" class="hover:text-luxuryGold-500 transition-colors py-2">SSS</a>
+            </nav>
+
+            <!-- CTA Header Action Button -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://wa.me/905551234567?text=Merhaba,%20Hidden%20Garden%20Villa%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="bg-gradient-to-r from-luxuryGold-500 to-luxuryGold-700 hover:from-luxuryGold-600 hover:to-luxuryGold-800 text-luxuryGreen-950 font-semibold px-6 py-3 rounded-full text-xs uppercase tracking-widest shadow-lg transition-all hover:scale-105 duration-300 border border-luxuryGold-500/20">
+                    <i class="fab fa-whatsapp text-lg mr-2"></i> İletişime Geç
+                </a>
+            </div>
+
+            <!-- Mobile Menu Switch -->
+            <button class="md:hidden text-luxuryBeige-100 hover:text-luxuryGold-500 transition-colors focus:outline-none p-2" id="mobileMenuBtn" aria-label="Menüyü Aç">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dynamic Drawer Menu -->
+        <div class="hidden md:hidden absolute top-20 left-0 w-full bg-luxuryGreen-950 border-b border-luxuryGold-700/20 py-6 px-6 transition-all duration-300" id="mobileDropdown">
+            <div class="flex flex-col space-y-4 text-sm tracking-wider uppercase text-luxuryBeige-100">
+                <a href="#özellikler" class="mobile-nav-link py-2 border-b border-luxuryGreen-800/50 hover:text-luxuryGold-500">Özellikler</a>
+                <a href="#galeri" class="mobile-nav-link py-2 border-b border-luxuryGreen-800/50 hover:text-luxuryGold-500">Galeri</a>
+                <a href="#neden-biz" class="mobile-nav-link py-2 border-b border-luxuryGreen-800/50 hover:text-luxuryGold-500">Neden Biz?</a>
+                <a href="#konum" class="mobile-nav-link py-2 border-b border-luxuryGreen-800/50 hover:text-luxuryGold-500">Konum</a>
+                <a href="#faq" class="mobile-nav-link py-2 border-b border-luxuryGreen-800/50 hover:text-luxuryGold-500">Sıkça Sorulanlar</a>
+                <div class="pt-4 flex flex-col gap-3">
+                    <a href="https://wa.me/905551234567?text=Merhaba,%20Hidden%20Garden%20Villa%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="w-full bg-[#25D366] text-white text-center py-3 rounded-xl font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> Hızlı WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="relative h-[90vh] md:h-screen flex items-center justify-center overflow-hidden bg-luxuryGreen-950">
+        <!-- Background Lazy Loaded Image Optimized with Linear Gradient overlay -->
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover opacity-60 scale-105 transition-transform duration-10000 ease-out" id="heroBgImage"
+                 src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Hidden Garden Villa Sapanca Havuz Görünümü">
+            <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-luxuryGreen-950/40 to-luxuryGreen-950/65"></div>
+        </div>
+
+        <!-- Central Hero Contents Area -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center mt-12 md:mt-0">
+            <!-- Luxury Shield Badge -->
+            <div class="inline-flex items-center gap-2 bg-luxuryGold-700/20 border border-luxuryGold-500/30 px-4 py-2 rounded-full mb-6 backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-luxuryGold-500 animate-ping"></span>
+                <span class="text-xs uppercase tracking-widest text-luxuryGold-100 font-medium">Sapanca'nın En Seçkin Korunaklı Villası</span>
+            </div>
+            
+            <h1 class="luxury-title text-4xl sm:text-6xl md:text-7.5xl font-extrabold text-luxuryBeige-50 tracking-wide leading-tight mb-6">
+                Doğanın İçinde <br class="hidden sm:inline"> <span class="text-luxuryGold-500">Lüks ve Huzur</span>
+            </h1>
+            
+            <p class="text-sm sm:text-lg md:text-xl text-luxuryBeige-200 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
+                Sapanca'nın büyüleyici doğasında, tamamen size ait ısıtmalı havuzlu, şömineli ve tam korunaklı ultra premium villa deneyimi.
+            </p>
+
+            <!-- Dynamic CTA Buttons with Smooth Animations -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/905551234567?text=Merhaba,%20Hidden%20Garden%20Villa%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+                   target="_blank" 
+                   rel="noopener"
+                   class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-luxuryGold-500 to-luxuryGold-700 hover:from-luxuryGold-600 hover:to-luxuryGold-800 text-luxuryGreen-950 font-bold rounded-full text-sm uppercase tracking-wider shadow-xl hover:scale-105 transition-all duration-300 flex items-center justify-center gap-3">
+                    <i class="fab fa-whatsapp text-lg"></i> WhatsApp Rezervasyon
+                </a>
+                <a href="#özellikler" 
+                   class="w-full sm:w-auto px-8 py-4 bg-transparent border border-luxuryBeige-300 hover:bg-luxuryBeige-100/10 text-luxuryBeige-50 font-bold rounded-full text-sm uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                    Villayı Keşfet <i class="fas fa-arrow-down text-xs"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Floating scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 flex flex-col items-center animate-bounce">
+            <span class="text-xs tracking-widest text-luxuryBeige-300 uppercase mb-2">Keşfet</span>
+            <i class="fas fa-chevron-down text-luxuryGold-500 text-sm"></i>
+        </div>
+    </section>
+
+    <section class="relative z-20 -mt-10 max-w-6xl mx-auto px-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4 shadow-xl border border-luxuryGold-500/10">
+                <div class="bg-luxuryGreen-950/10 p-3 rounded-xl text-luxuryGold-700">
+                    <i class="fas fa-shield-alt text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-luxuryGreen-950 tracking-wider">%100 Güvenli Tatil</h3>
+                    <p class="text-[11px] text-gray-500 mt-0.5">Yasal Ruhsatlı Tesis</p>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4 shadow-xl border border-luxuryGold-500/10">
+                <div class="bg-luxuryGreen-950/10 p-3 rounded-xl text-luxuryGold-700">
+                    <i class="fas fa-water text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-luxuryGreen-950 tracking-wider">Isıtmalı Özel Havuz</h3>
+                    <p class="text-[11px] text-gray-500 mt-0.5">Dört Mevsim Keyif</p>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4 shadow-xl border border-luxuryGold-500/10">
+                <div class="bg-luxuryGreen-950/10 p-3 rounded-xl text-luxuryGold-700">
+                    <i class="fas fa-eye-slash text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-luxuryGreen-950 tracking-wider">Tam Korunaklı</h3>
+                    <p class="text-[11px] text-gray-500 mt-0.5">Size Özel Mahremiyet</p>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4 shadow-xl border border-luxuryGold-500/10">
+                <div class="bg-luxuryGreen-950/10 p-3 rounded-xl text-luxuryGold-700">
+                    <i class="fas fa-fire text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-luxuryGreen-950 tracking-wider">Taş Şömine & Jakuzi</h3>
+                    <p class="text-[11px] text-gray-500 mt-0.5">Nostaljik Atmosfer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="özellikler" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-700 font-semibold block mb-2">EŞSİZ DONANIMLAR</span>
+            <h2 class="luxury-title text-3xl sm:text-5xl font-bold text-luxuryGreen-950">Seçkin Konforunuz İçin Tasarlandı</h2>
+            <p class="text-gray-600 mt-4 font-light text-sm sm:text-base">
+                Doğa ile baş başa geçirilecek her anı unutulmaz kılmak için lüks ve fonksiyonelliği bir araya getirdik. En ince detayına kadar düşünülmüş ayrıcalıklar:
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <!-- Feature Card: Özel Havuz -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-swimmer text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Özel Havuz</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Sadece size tahsis edilmiş geniş, korunaklı yüzme havuzu.</p>
+            </div>
+
+            <!-- Feature Card: Isıtmalı Havuz -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-temperature-high text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Isıtmalı Havuz</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Soğuk kış günlerinde bile havuz keyfi sunan modern ısıtma sistemi.</p>
+            </div>
+
+            <!-- Feature Card: Bahçe Alanı -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-tree text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Geniş Bahçe Alanı</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Meyve ağaçları ve rengarenk çiçeklerle bezenmiş peyzajlı çim alan.</p>
+            </div>
+
+            <!-- Feature Card: Şömine -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-fire-alt text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Taş Şömine</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Salonda çıtırdayan odun ateşi eşliğinde nostaljik ve sıcak akşamlar.</p>
+            </div>
+
+            <!-- Feature Card: Barbekü -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-hamburger text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Barbekü Keyfi</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Bahçede lezzetli ızgaralar hazırlayabileceğiniz özel barbekü alanı.</p>
+            </div>
+
+            <!-- Feature Card: WiFi -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-wifi text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Yüksek Hızlı WiFi</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Hem dinlenip hem çalışabileceğiniz hızlı ve kesintisiz fiber internet.</p>
+            </div>
+
+            <!-- Feature Card: Netflix -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-tv text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Smart TV & Netflix</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Geniş ekranda kesintisiz dizi, sinema ve multimedya eğlencesi.</p>
+            </div>
+
+            <!-- Feature Card: Doğa Manzarası -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-mountain text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Doğa Manzarası</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Her sabah gözlerinizi açacağınız yeşilin her tonunu barındıran manzara.</p>
+            </div>
+
+            <!-- Feature Card: Tam Korunaklı Alan -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-user-shield text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Yüksek Gizlilik</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Dışarıdan görünmeyen, yüksek çitlerle çevrili %100 izole bahçe alanı.</p>
+            </div>
+
+            <!-- Feature Card: Aileye Uygun -->
+            <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 hover:border-luxuryGold-500 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col items-center text-center group">
+                <div class="w-16 h-16 bg-luxuryBeige-100 rounded-2xl flex items-center justify-center text-luxuryGreen-950 group-hover:bg-luxuryGreen-950 group-hover:text-luxuryGold-500 transition-all duration-300 mb-6">
+                    <i class="fas fa-users text-2xl"></i>
+                </div>
+                <h3 class="text-base font-bold text-luxuryGreen-950 mb-2">Aileye Uygun</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Güvenli çevre koşullarıyla aileler ve çocuklu misafirlerimiz için mükemmel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-24 bg-luxuryGreen-950 text-luxuryBeige-100 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-500 font-semibold block mb-2">FOTOĞRAFLAR</span>
+                    <h2 class="luxury-title text-3xl sm:text-5xl font-bold">Zarafeti Yakından İnceleyin</h2>
+                </div>
+                <!-- Filter categories -->
+                <div class="flex flex-wrap gap-2 mt-6 md:mt-0 text-xs uppercase tracking-widest">
+                    <button onclick="filterGallery('all')" class="gallery-tab active-tab bg-luxuryGold-500 text-luxuryGreen-950 px-5 py-2.5 rounded-full font-bold transition-all">Tümü</button>
+                    <button onclick="filterGallery('exterior')" class="gallery-tab bg-luxuryGreen-900 border border-luxuryGold-700/20 px-5 py-2.5 rounded-full font-semibold hover:border-luxuryGold-500 transition-all">Dış Mekan & Havuz</button>
+                    <button onclick="filterGallery('interior')" class="gallery-tab bg-luxuryGreen-900 border border-luxuryGold-700/20 px-5 py-2.5 rounded-full font-semibold hover:border-luxuryGold-500 transition-all">İç Mekan & Salon</button>
+                    <button onclick="filterGallery('bedroom')" class="gallery-tab bg-luxuryGreen-900 border border-luxuryGold-700/20 px-5 py-2.5 rounded-full font-semibold hover:border-luxuryGold-500 transition-all">Odalar & Banyo</button>
+                </div>
+            </div>
+
+            <!-- Dynamic Grid/Masonry Gallery -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+                
+                <!-- Item 1 -->
+                <div class="gallery-item exterior relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(0)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Villa Dış Görünüş Havuz">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">Dış Mekan</span>
+                            <h4 class="text-lg font-bold">Özel Havuz & Villa Cephesi</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item interior relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(1)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Geniş Salon ve Şömine Köşesi">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">İç Mekan</span>
+                            <h4 class="text-lg font-bold">Geniş Salon & Taş Şömine Köşesi</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item bedroom relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(2)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Ebeveyn Yatak Odası Premium Çift Kişilik">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">Odalar</span>
+                            <h4 class="text-lg font-bold">Ebeveyn Yatak Odası</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item exterior relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(3)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80" alt="Isıtmalı Havuz Gece Görünüşü">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">Dış Mekan</span>
+                            <h4 class="text-lg font-bold">Isıtmalı Havuz & Akşam Işıkları</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item interior relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(4)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80" alt="Modern Mutfak Donanımı ve Yemek Masası">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">İç Mekan</span>
+                            <h4 class="text-lg font-bold">Tam Donanımlı Lüks Mutfak</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item bedroom relative overflow-hidden rounded-3xl group cursor-pointer aspect-[4/3] shadow-lg border border-luxuryGold-500/10" onclick="openLightbox(5)">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Premium Jakuzi ve Banyo">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxuryGreen-950 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-luxuryGold-500 tracking-widest uppercase">Odalar</span>
+                            <h4 class="text-lg font-bold">Lüks Jakuzi ve Banyo Alanı</h4>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 hidden flex-col justify-between p-4">
+        <!-- Lightbox Actions Header -->
+        <div class="flex justify-between items-center text-white py-4 px-6">
+            <span class="text-xs uppercase tracking-widest" id="lightboxCounter">1 / 6</span>
+            <button onclick="closeLightbox()" class="text-white hover:text-luxuryGold-500 text-3xl focus:outline-none cursor-pointer">
+                &times;
+            </button>
+        </div>
+
+        <!-- Central Display Area -->
+        <div class="flex items-center justify-between flex-1 relative max-w-5xl mx-auto w-full">
+            <button onclick="prevLightbox()" class="absolute left-4 bg-white/10 hover:bg-white/20 text-white rounded-full p-4 hover:text-luxuryGold-500 transition-colors z-10" aria-label="Önceki Görsel">
+                <i class="fas fa-chevron-left text-2xl"></i>
+            </button>
+
+            <div class="w-full h-full flex items-center justify-center p-4">
+                <img id="lightboxImg" class="max-w-full max-h-[70vh] object-contain rounded-xl select-none" src="" alt="Lightbox Görsel">
+            </div>
+
+            <button onclick="nextLightbox()" class="absolute right-4 bg-white/10 hover:bg-white/20 text-white rounded-full p-4 hover:text-luxuryGold-500 transition-colors z-10" aria-label="Sonraki Görsel">
+                <i class="fas fa-chevron-right text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Captions Footer Area -->
+        <div class="text-center text-white pb-8">
+            <h4 class="text-lg font-serif tracking-wide text-luxuryGold-500" id="lightboxTitle">Görsel Başlığı</h4>
+            <p class="text-xs text-gray-400 mt-1 uppercase tracking-widest" id="lightboxCategory">Görsel Kategorisi</p>
+        </div>
+    </div>
+
+    <section id="neden-biz" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <!-- Left Narrative & Badges -->
+            <div>
+                <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-700 font-semibold block mb-2">DOĞRU SEÇİM</span>
+                <h2 class="luxury-title text-3xl sm:text-5xl font-bold text-luxuryGreen-950 mb-6">Neden Hidden Garden Sapanca?</h2>
+                <p class="text-gray-600 font-light leading-relaxed mb-8">
+                    Biz bir konaklama tesisinden çok daha fazlasıyız. Hidden Garden, size lüksün konforla, yeşilin ise mavinin her tonuyla dans ettiği büyülü bir sığınak vadediyor. Tüm detayları misafirlerimizin güvenliği, huzuru ve konforu odaklı şekillendirdik.
+                </p>
+
+                <!-- High Quality Bullet list with SVG checks -->
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-luxuryGold-500 shrink-0">
+                            <i class="fas fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-luxuryGreen-950">Resmi ve Güvenilir İşletme</h4>
+                            <p class="text-xs text-gray-500 mt-1">Gerekli tüm izinlere ve turizm ruhsatlarına sahip, yasal denetime tabii şeffaf yönetim anlayışı.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-luxuryGold-500 shrink-0">
+                            <i class="fas fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-luxuryGreen-950">Kişiselleştirilmiş Premium Hizmet</h4>
+                            <p class="text-xs text-gray-500 mt-1">Özel giriş, 7/24 destek hattı ve konaklamanız süresince size yardımcı olacak profesyonel ekip.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-luxuryGold-500 shrink-0">
+                            <i class="fas fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-luxuryGreen-950">Ultra Hijyen & Temizlik Protokolü</h4>
+                            <p class="text-xs text-gray-500 mt-1">Her misafir girişinden önce profesyonel ekiplerce sterilize edilen mekanlar ve havuz suları.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Visual trust cards and counters -->
+            <div class="grid grid-cols-2 gap-6 relative">
+                <!-- Golden Accent ring behind -->
+                <div class="absolute -inset-4 bg-luxuryGold-500/5 rounded-3xl blur-2xl z-0"></div>
+
+                <div class="bg-gradient-to-br from-luxuryGreen-950 to-luxuryGreen-900 text-luxuryBeige-100 p-8 rounded-3xl relative z-10 flex flex-col justify-between h-56 border border-luxuryGold-500/20">
+                    <h3 class="luxury-title text-4xl sm:text-5xl font-extrabold text-luxuryGold-500">1.2k+</h3>
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider">Mutlu Misafir</h4>
+                        <p class="text-[11px] text-luxuryBeige-300 mt-1">Sorunsuz ve unutulmaz tatil deneyimi yaşayan seçkin ailelerimiz.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl relative z-10 flex flex-col justify-between h-56 border border-luxuryBeige-300 shadow-xl">
+                    <h3 class="luxury-title text-4xl sm:text-5xl font-extrabold text-luxuryGreen-950">4.9/5</h3>
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider text-luxuryGreen-950">Misafir Değerlendirmesi</h4>
+                        <p class="text-[11px] text-gray-500 mt-1">Google ve acente platformları üzerinden gelen tam puan yorumlarımız.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl relative z-10 flex flex-col justify-between h-56 border border-luxuryBeige-300 shadow-xl">
+                    <h3 class="luxury-title text-4xl sm:text-5xl font-extrabold text-luxuryGreen-950">%100</h3>
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider text-luxuryGreen-950">Gizlilik & Koruma</h4>
+                        <p class="text-[11px] text-gray-500 mt-1">Tamamen korunaklı çevresel peyzaj tasarımı ile tam mahremiyet.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-luxuryGold-600 to-luxuryGold-700 text-luxuryGreen-950 p-8 rounded-3xl relative z-10 flex flex-col justify-between h-56 shadow-2xl">
+                    <h3 class="luxury-title text-4xl sm:text-5xl font-extrabold text-luxuryGreen-950">7/24</h3>
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider">Destek Hizmeti</h4>
+                        <p class="text-[11px] text-luxuryGreen-950/80 mt-1">Giriş anınızdan çıkışınıza kadar her ihtiyacınız için anında iletişim.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-luxuryBeige-100 border-t border-b border-luxuryBeige-300 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-700 font-semibold block mb-2">MİSAFİR DENEYİMLERİ</span>
+                <h2 class="luxury-title text-3xl sm:text-5xl font-bold text-luxuryGreen-950">Misafirlerimiz Neler Söyledi?</h2>
+                <p class="text-gray-600 mt-4 font-light text-sm">Doğrudan rezervasyon yapan ve rüya gibi bir tatil geçiren değerli misafirlerimizin gerçek yorumları.</p>
+            </div>
+
+            <!-- Custom Testimonial Cards Layout (Interactive dynamic cards) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 shadow-lg flex flex-col justify-between hover:scale-103 transition-transform duration-300">
+                    <div>
+                        <!-- Five gold stars -->
+                        <div class="flex gap-1 text-luxuryGold-500 mb-6">
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                        </div>
+                        <p class="text-gray-600 italic leading-relaxed text-sm">
+                            "Mükemmel bir hafta sonuydu. Havuzun ısıtması sıcacık ve tertemizdi. Bahçenin tamamen izole olması, eşimin ve çocuklarımın rahatça hareket etmesini sağladı. Şömine başında kahve içmek paha biçilemezdi. Kesinlikle tekrar geleceğiz."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-8 pt-6 border-t border-luxuryBeige-200">
+                        <div class="w-12 h-12 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-white font-bold text-sm tracking-wider">
+                            EA
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-luxuryGreen-950">Elif Aksoy</h4>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">Aile Konaklaması (Kasım 2025)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 shadow-lg flex flex-col justify-between hover:scale-103 transition-transform duration-300">
+                    <div>
+                        <!-- Five gold stars -->
+                        <div class="flex gap-1 text-luxuryGold-500 mb-6">
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                        </div>
+                        <p class="text-gray-600 italic leading-relaxed text-sm">
+                            "Bunca zamandır Sapanca'da kaldığım en lüks ve en temiz villalardan biriydi. Mobilyalar sıfır ayarında, banyo ve mutfak son derece lüks döşenmiş. Bizimle ilgilenen arkadaş her saat telefonlarımıza döndü. Güvenilir işletme arayanlar kaçırmasın."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-8 pt-6 border-t border-luxuryBeige-200">
+                        <div class="w-12 h-12 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-white font-bold text-sm tracking-wider">
+                            MK
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-luxuryGreen-950">Murat Kaya</h4>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">Arkadaş Grubu (Ocak 2026)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-luxuryBeige-300 shadow-lg flex flex-col justify-between hover:scale-103 transition-transform duration-300">
+                    <div>
+                        <!-- Five gold stars -->
+                        <div class="flex gap-1 text-luxuryGold-500 mb-6">
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                        </div>
+                        <p class="text-gray-600 italic leading-relaxed text-sm">
+                            "Eşimle balayımız için Hidden Garden'ı seçtik. Jakuzi, şömine ve havuzun keyfi gerçekten muhteşemdi. Sapanca gölüne çok yakın konumda. Bize özel ikramları için ev sahibine çok teşekkür ederiz. 5 yıldızdan fazlasını hak ediyor."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-8 pt-6 border-t border-luxuryBeige-200">
+                        <div class="w-12 h-12 rounded-full bg-luxuryGreen-950 flex items-center justify-center text-white font-bold text-sm tracking-wider">
+                            SY
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-luxuryGreen-950">Selin Yılmaz</h4>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-widest">Balayı Çifti (Şubat 2026)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center mb-16">
+            <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-700 font-semibold block mb-2">MERAK EDİLENLER</span>
+            <h2 class="luxury-title text-3xl sm:text-5xl font-bold text-luxuryGreen-950">Sıkça Sorulan Sorular</h2>
+            <p class="text-gray-600 mt-4 font-light text-sm">Konaklamanız öncesinde aklınıza gelebilecek tüm soruları şeffaflıkla yanıtladık.</p>
+        </div>
+
+        <div class="space-y-4">
+            <!-- Accordion 1 -->
+            <div class="bg-white border border-luxuryBeige-300 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleAccordion(1)" class="w-full text-left py-6 px-8 flex justify-between items-center font-bold text-luxuryGreen-950 hover:text-luxuryGold-700 transition-colors focus:outline-none select-none">
+                    <span>Havuz ısıtması kış aylarında kaç dereceye kadar çıkıyor?</span>
+                    <i id="faqIcon-1" class="fas fa-plus text-xs text-luxuryGold-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faqAnswer-1" class="hidden px-8 pb-6 text-gray-600 text-sm leading-relaxed border-t border-luxuryBeige-100 pt-4">
+                    Isıtmalı havuzumuz kış sezonu boyunca sürekli devrede olup su sıcaklığı stabil olarak 28°C - 31°C dereceleri arasında tutulmaktadır. En sert kış koşullarında bile son derece konforlu bir yüzme deneyimi sunar.
+                </div>
+            </div>
+
+            <!-- Accordion 2 -->
+            <div class="bg-white border border-luxuryBeige-300 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleAccordion(2)" class="w-full text-left py-6 px-8 flex justify-between items-center font-bold text-luxuryGreen-950 hover:text-luxuryGold-700 transition-colors focus:outline-none select-none">
+                    <span>Villa tamamen korunaklı mı? Mahremiyet nasıl sağlanıyor?</span>
+                    <i id="faqIcon-2" class="fas fa-plus text-xs text-luxuryGold-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faqAnswer-2" class="hidden px-8 pb-6 text-gray-600 text-sm leading-relaxed border-t border-luxuryBeige-100 pt-4">
+                    Evet, Hidden Garden Villa tamamen korunaklıdır. Villanın bahçesi ve havuz alanı yüksek, sık çit bitkileri ve modern dekoratif duvarlar ile çevrelenmiştir. Dışarıdan veya çevre binalardan havuz ve bahçe kesinlikle görünmemektedir.
+                </div>
+            </div>
+
+            <!-- Accordion 3 -->
+            <div class="bg-white border border-luxuryBeige-300 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleAccordion(3)" class="w-full text-left py-6 px-8 flex justify-between items-center font-bold text-luxuryGreen-950 hover:text-luxuryGold-700 transition-colors focus:outline-none select-none">
+                    <span>Giriş ve çıkış saatleri nelerdir?</span>
+                    <i id="faqIcon-3" class="fas fa-plus text-xs text-luxuryGold-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faqAnswer-3" class="hidden px-8 pb-6 text-gray-600 text-sm leading-relaxed border-t border-luxuryBeige-100 pt-4">
+                    Villamıza standart giriş saati 14:00, çıkış saati ise en geç 11:00'dir. Aradaki sürede profesyonel temizlik ekibimiz sonraki misafirimiz için detaylı hijyen ve sterilizasyon çalışmaları gerçekleştirmektedir.
+                </div>
+            </div>
+
+            <!-- Accordion 4 -->
+            <div class="bg-white border border-luxuryBeige-300 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleAccordion(4)" class="w-full text-left py-6 px-8 flex justify-between items-center font-bold text-luxuryGreen-950 hover:text-luxuryGold-700 transition-colors focus:outline-none select-none">
+                    <span>Rezervasyon iptali ve kapora süreci nasıl işliyor?</span>
+                    <i id="faqIcon-4" class="fas fa-plus text-xs text-luxuryGold-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faqAnswer-4" class="hidden px-8 pb-6 text-gray-600 text-sm leading-relaxed border-t border-luxuryBeige-100 pt-4">
+                    Rezervasyonunuzu kesinleştirmek için toplam tutarın bir kısmı kapora olarak talep edilir. Kalan tutar giriş esnasında nakit veya havale olarak tahsil edilir. İptal koşulları ve detaylı esneklikler için lütfen rezervasyon temsilcimiz ile WhatsApp üzerinden görüşün.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-luxuryGreen-950 text-luxuryBeige-100 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-10">
+                <i class="fab fa-instagram text-4xl text-luxuryGold-500 mb-4"></i>
+                <h3 class="luxury-title text-2xl sm:text-3xl font-bold">Bizi Instagram'da Takip Edin</h3>
+                <p class="text-xs text-luxuryBeige-300 mt-2 tracking-widest uppercase">@hiddengardensapanca</p>
+            </div>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <div class="relative overflow-hidden aspect-square rounded-2xl group">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=500&q=80" alt="Instagram 1">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-2xl text-white"></i>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden aspect-square rounded-2xl group">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=500&q=80" alt="Instagram 2">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-2xl text-white"></i>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden aspect-square rounded-2xl group">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=500&q=80" alt="Instagram 3">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-2xl text-white"></i>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden aspect-square rounded-2xl group">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=500&q=80" alt="Instagram 4">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-2xl text-white"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="konum" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Left Info Area -->
+            <div>
+                <span class="text-xs uppercase tracking-[0.3em] text-luxuryGold-700 font-semibold block mb-2">MERKEZİ VE SAKİN</span>
+                <h2 class="luxury-title text-3xl sm:text-5xl font-bold text-luxuryGreen-950 mb-6">Ulaşımı Kolay, Şehirden İzole</h2>
+                <p class="text-gray-600 font-light leading-relaxed mb-8">
+                    Sapanca'nın en prestijli bölgesinde konumlanan Hidden Garden Villa, hem İstanbul ve Ankara'ya son derece kolay ulaşım mesafesinde yer alıyor, hem de doğanın sessizliğini bozmuyor.
+                </p>
+
+                <!-- Nearby hot spots list -->
+                <h3 class="font-bold text-luxuryGreen-950 uppercase tracking-widest text-xs mb-4">ÖNEMLİ NOKTALARA UZAKLIKLAR</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white p-4 rounded-2xl border border-luxuryBeige-300 flex items-center gap-3">
+                        <i class="fas fa-water text-luxuryGold-500 text-lg shrink-0"></i>
+                        <div>
+                            <span class="text-xs font-bold text-luxuryGreen-950 block">Sapanca Gölü</span>
+                            <span class="text-[11px] text-gray-500">Araç ile sadece 5 dakika</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-luxuryBeige-300 flex items-center gap-3">
+                        <i class="fas fa-utensils text-luxuryGold-500 text-lg shrink-0"></i>
+                        <div>
+                            <span class="text-xs font-bold text-luxuryGreen-950 block">Restoranlar & Kafeler</span>
+                            <span class="text-[11px] text-gray-500">Yürüme mesafesinde (800m)</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-luxuryBeige-300 flex items-center gap-3">
+                        <i class="fas fa-motorcycle text-luxuryGold-500 text-lg shrink-0"></i>
+                        <div>
+                            <span class="text-xs font-bold text-luxuryGreen-950 block">ATV & Doğa Turları</span>
+                            <span class="text-[11px] text-gray-500">Araç ile 3 dakika</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-luxuryBeige-300 flex items-center gap-3">
+                        <i class="fas fa-mountain text-luxuryGold-500 text-lg shrink-0"></i>
+                        <div>
+                            <span class="text-xs font-bold text-luxuryGreen-950 block">Kartepe Kayak Merkezi</span>
+                            <span class="text-[11px] text-gray-500">Araç ile 25 dakika</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Open map CTA button -->
+                <div class="mt-8 flex gap-4">
+                    <a href="https://maps.google.com" target="_blank" rel="noopener" class="px-6 py-3.5 bg-luxuryGreen-950 hover:bg-luxuryGreen-900 text-luxuryBeige-100 rounded-full font-bold text-xs uppercase tracking-widest shadow-md transition-all">
+                        <i class="fas fa-map-marked-alt mr-2"></i> Haritada Aç
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Styled Iframe Google Map Card -->
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] group">
+                <!-- Fallback Map background if iframe is slow -->
+                <iframe 
+                    class="w-full h-full border-0 rounded-2xl"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12093.435749023245!2d30.252654350000003!3d40.69341115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14ccb47e2ef309ef%3A0xc3b44b8ee34f3b79!2sSapanca%2C%20Sakarya!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Hidden Garden Villa Sapanca Lokasyonu">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-luxuryGreen-950 text-luxuryBeige-100 py-24 relative overflow-hidden reveal">
+        <!-- Abstract circular ambient background glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-luxuryGold-500/10 rounded-full blur-3xl z-0 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <span class="text-xs uppercase tracking-[0.4em] text-luxuryGold-500 font-bold block mb-4">SINIRLI KONTENJAN</span>
+            <h2 class="luxury-title text-4xl sm:text-6xl font-bold mb-6">Hayalinizdeki Sapanca Tatili <br> İçin Hemen İletişime Geçin</h2>
+            <p class="text-sm sm:text-lg text-luxuryBeige-300 font-light max-w-2xl mx-auto mb-12 leading-relaxed">
+                Şehir stresini arkanızda bırakıp, şömine başında ve sıcacık havuzunuzda dinlenmek için tarihleri tükenmeden yerinizi ayırtın.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="https://wa.me/905551234567?text=Merhaba,%20Hidden%20Garden%20Villa%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+                   target="_blank" 
+                   rel="noopener"
+                   class="w-full sm:w-auto px-10 py-5 bg-[#25D366] hover:bg-[#20ba56] text-white font-bold rounded-full text-sm uppercase tracking-wider shadow-2xl transition-all hover:scale-105 duration-300 flex items-center justify-center gap-3">
+                    <i class="fab fa-whatsapp text-xl"></i> WhatsApp Rezervasyon
+                </a>
+                <a href="tel:+905551234567" 
+                   class="w-full sm:w-auto px-10 py-5 bg-gradient-to-r from-luxuryGold-500 to-luxuryGold-700 hover:from-luxuryGold-600 hover:to-luxuryGold-800 text-luxuryGreen-950 font-bold rounded-full text-sm uppercase tracking-wider shadow-xl transition-all hover:scale-105 duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-phone-alt"></i> Hemen Ara: +90 555 123 45 67
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-luxuryGreen-950 text-luxuryBeige-200 border-t border-luxuryGold-700/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                
+                <!-- Logo & Brand Statement -->
+                <div class="space-y-4">
+                    <a href="#hero" class="flex flex-col select-none">
+                        <span class="luxury-title text-2xl font-semibold tracking-widest text-luxuryGold-500">HIDDEN GARDEN</span>
+                        <span class="text-[10px] uppercase tracking-[0.4em] text-luxuryBeige-300">Sapanca Luxury Villa</span>
+                    </a>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Sapanca'nın en prestijli, doğa dostu ve konforlu lüks tatil sığınağı. Unutulmaz anılar biriktirmeniz için her detayı özenle tasarladık.
+                    </p>
+                    <!-- Social icons -->
+                    <div class="flex gap-4 text-lg">
+                        <a href="https://instagram.com" target="_blank" class="hover:text-luxuryGold-500 transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="hover:text-luxuryGold-500 transition-colors"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/905551234567" class="hover:text-luxuryGold-500 transition-colors"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-luxuryGold-500 mb-6">Hızlı Menü</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="#özellikler" class="hover:text-luxuryGold-500 transition-colors">Villa Özellikleri</a></li>
+                        <li><a href="#galeri" class="hover:text-luxuryGold-500 transition-colors">Fotoğraf Galerisi</a></li>
+                        <li><a href="#neden-biz" class="hover:text-luxuryGold-500 transition-colors">Neden Biz?</a></li>
+                        <li><a href="#konum" class="hover:text-luxuryGold-500 transition-colors">Lokasyon & Harita</a></li>
+                        <li><a href="#faq" class="hover:text-luxuryGold-500 transition-colors">Sıkça Sorulanlar</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal links -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-luxuryGold-500 mb-6">Yasal & İletişim</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="#hero" class="hover:text-luxuryGold-500 transition-colors">Kullanım Koşulları</a></li>
+                        <li><a href="#hero" class="hover:text-luxuryGold-500 transition-colors">Gizlilik Sözleşmesi</a></li>
+                        <li><a href="#hero" class="hover:text-luxuryGold-500 transition-colors">KVKK Aydınlatma Metni</a></li>
+                        <li><span class="text-gray-400">Ruhsat No: 54-Sap-99081</span></li>
+                    </ul>
+                </div>
+
+                <!-- Direct Contact info -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-luxuryGold-500 mb-6">Rezervasyon</h4>
+                    <ul class="space-y-3 text-xs text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-phone-alt text-luxuryGold-500"></i>
+                            <a href="tel:+905551234567" class="hover:text-white text-luxuryBeige-100 transition-colors">+90 555 123 45 67</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fab fa-whatsapp text-luxuryGold-500"></i>
+                            <a href="https://wa.me/905551234567" class="hover:text-white text-luxuryBeige-100 transition-colors">+90 555 123 45 67</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-envelope text-luxuryGold-500"></i>
+                            <span class="hover:text-white transition-colors">rezervasyon@hiddengardensapanca.com</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt text-luxuryGold-500 mt-1"></i>
+                            <span>Sapanca / Sakarya, Türkiye</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Credits -->
+            <div class="border-t border-luxuryGreen-900 mt-16 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+                <p>&copy; 2026 Hidden Garden Villa Sapanca. Tüm Hakları Saklıdır.</p>
+                <p class="tracking-wide">Designed with <i class="fas fa-heart text-red-600"></i> for Premium Hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Global variables for Lightbox and features
+        const galleryItems = [
+            {
+                src: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+                title: "Özel Havuz & Villa Cephesi",
+                category: "DIŞ MEKAN"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+                title: "Geniş Salon & Taş Şömine Köşesi",
+                category: "İÇ MEKAN"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+                title: "Ebeveyn Yatak Odası",
+                category: "ODALAR"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=80",
+                title: "Isıtmalı Havuz & Akşam Işıkları",
+                category: "DIŞ MEKAN"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=1200&q=80",
+                title: "Tam Donanımlı Lüks Mutfak",
+                category: "İÇ MEKAN"
+            },
+            {
+                src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+                title: "Lüks Jakuzi ve Banyo Alanı",
+                category: "ODALAR"
+            }
+        ];
+        
+        let currentLightboxIndex = 0;
+
+        // Header Transformation on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 50) {
+                header.classList.remove('py-4');
+                header.classList.add('shadow-xl', 'bg-luxuryGreen-950');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+
+        // Mobile dropdown toggle script
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileDropdown = document.getElementById('mobileDropdown');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileDropdown.classList.toggle('hidden');
+        });
+
+        // Close dropdown when mobile links are clicked
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDropdown.classList.add('hidden');
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, {
+            root: null,
+            threshold: 0.15
+        });
+
+        document.querySelectorAll('.reveal').forEach(element => {
+            revealObserver.observe(element);
+        });
+
+        // Auto trigger animations for initial viewport elements
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll('.reveal').forEach((el, index) => {
+                if (el.getBoundingClientRect().top < window.innerHeight) {
+                    setTimeout(() => {
+                        el.classList.add('active');
+                    }, index * 100);
+                }
+            });
+        });
+
+        // Gallery Category Filters
+        function filterGallery(category) {
+            // Update Tab active states
+            const tabs = document.querySelectorAll('.gallery-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-luxuryGold-500', 'text-luxuryGreen-950', 'active-tab');
+                tab.classList.add('bg-luxuryGreen-900', 'border', 'border-luxuryGold-700/20', 'text-luxuryBeige-100');
+            });
+
+            // Set current tab active
+            const clickedTab = event.currentTarget;
+            clickedTab.classList.remove('bg-luxuryGreen-900', 'border', 'border-luxuryGold-700/20', 'text-luxuryBeige-100');
+            clickedTab.classList.add('bg-luxuryGold-500', 'text-luxuryGreen-950', 'active-tab');
+
+            // Show / Hide Items
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.classList.remove('hidden');
+                    // Add entry animation styling dynamically
+                    item.classList.add('animate-fade-in');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Lightbox Functions
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            document.getElementById('lightbox').classList.remove('hidden');
+            document.getElementById('lightbox').classList.add('flex');
+            document.body.style.overflow = 'hidden'; // Lock background scroll
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+            document.getElementById('lightbox').classList.remove('flex');
+            document.body.style.overflow = 'auto'; // Unlock background scroll
+        }
+
+        function updateLightboxContent() {
+            const item = galleryItems[currentLightboxIndex];
+            document.getElementById('lightboxImg').src = item.src;
+            document.getElementById('lightboxTitle').innerText = item.title;
+            document.getElementById('lightboxCategory').innerText = item.category;
+            document.getElementById('lightboxCounter').innerText = `${currentLightboxIndex + 1} / ${galleryItems.length}`;
+        }
+
+        function prevLightbox() {
+            currentLightboxIndex = (currentLightboxIndex - 1 + galleryItems.length) % galleryItems.length;
+            updateLightboxContent();
+        }
+
+        function nextLightbox() {
+            currentLightboxIndex = (currentLightboxIndex + 1) % galleryItems.length;
+            updateLightboxContent();
+        }
+
+        // Keyboard navigation support for Lightbox accessibility
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('lightbox');
+            if (!lightbox.classList.contains('hidden')) {
+                if (e.key === 'ArrowLeft') prevLightbox();
+                if (e.key === 'ArrowRight') nextLightbox();
+                if (e.key === 'Escape') closeLightbox();
+            }
+        });
+
+        // Accordion (FAQ) Script
+        function toggleAccordion(index) {
+            const answer = document.getElementById(`faqAnswer-${index}`);
+            const icon = document.getElementById(`faqIcon-${index}`);
+            
+            // Check if it is currently hidden
+            if (answer.classList.contains('hidden')) {
+                // Open clicked
+                answer.classList.remove('hidden');
+                icon.classList.remove('fa-plus');
+                icon.classList.add('fa-minus', 'rotate-180');
+            } else {
+                // Close clicked
+                answer.classList.add('hidden');
+                icon.classList.remove('fa-minus', 'rotate-180');
+                icon.classList.add('fa-plus');
+            }
+        }
+    </script>
+</body>
+</html>
